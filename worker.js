@@ -3,7 +3,7 @@
 /** @satisfies {ExportedHandler<Env>} */
 const worker = {
 	async fetch(request) {
-		return new Response("Hello, world! It's me again.")
+		return new Response("Hello, world! It's me.")
 	}
 }
 
