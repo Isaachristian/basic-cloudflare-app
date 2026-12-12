@@ -15,7 +15,7 @@
   "type": "commonjs",
   "main": "worker.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "wrangler dev"
   },
   "devDependencies": {
     "wrangler": "^4.172.1"

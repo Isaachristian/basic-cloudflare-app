@@ -1,3 +1,6 @@
 name = "basic-cloudflare-app"
 main = "src/worker.js"
 compatibility_date = "2026-12-09"
+
+[assets]
+directory = "./public"
